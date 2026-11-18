@@ -7,6 +7,7 @@ payload:
   - DOMAIN-SUFFIX,grx.rent
   - DOMAIN-SUFFIX,671234.xyz
   - DOMAIN-SUFFIX,flowaccess.org
+  - IP-CIDR,47.243.234.93/32,no-resolve
   - DOMAIN-SUFFIX,steamcontent.com
   - DOMAIN-SUFFIX,steamstatic.com
   - DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
